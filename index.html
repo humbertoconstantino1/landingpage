@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gerencie seus empréstimos de forma simples e eficiente. Sistema completo para controle de empréstimos, juros, vencimentos e relatórios.">
+    <title>EmprestApp - Gerencie seus Empréstimos com Facilidade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">💰</div>
+                    <span class="logo-text">EmprestApp</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Recursos</a>
+                    <a href="#demo">Demonstração</a>
+                    <a href="#pricing">Preços</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#login" class="btn-login">Entrar</a>
+                    <a href="#signup" class="btn-primary">Começar Grátis</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Gerencie seus <span class="gradient-text">Empréstimos</span> de forma Profissional
+                    </h1>
+                    <p class="hero-description">
+                        Sistema completo para controle de empréstimos, cálculo automático de juros, 
+                        gestão de vencimentos e relatórios detalhados. Tudo em um só lugar.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#signup" class="btn-primary btn-large">Começar Grátis</a>
+                        <a href="#demo" class="btn-secondary btn-large">Ver Demonstração</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Online</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Disponível</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">R$ 0</div>
+                            <div class="stat-label">Para começar</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="dashboard-preview">
+                        <div class="preview-header">
+                            <div class="preview-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span class="preview-title">EmprestApp</span>
+                        </div>
+                        <div class="preview-content">
+                            <div class="preview-card">
+                                <div class="card-status success">
+                                    <span>✓</span> Em dia
+                                </div>
+                                <div class="card-header">
+                                    <div class="card-avatar">👤</div>
+                                    <div class="card-info">
+                                        <h3>João Silva</h3>
+                                        <p>📅 Vence: 15/12/2024</p>
+                                    </div>
+                                    <div class="card-value">
+                                        <span class="value-label">Juros</span>
+                                        <span class="value-amount">R$ 50,00</span>
+                                        <span class="value-percent">5%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="preview-card">
+                                <div class="card-status success">
+                                    <span>✓</span> Em dia
+                                </div>
+                                <div class="card-header">
+                                    <div class="card-avatar">👤</div>
+                                    <div class="card-info">
+                                        <h3>Maria Santos</h3>
+                                        <p>📅 Vence: 20/12/2024</p>
+                                    </div>
+                                    <div class="card-value">
+                                        <span class="value-label">Juros</span>
+                                        <span class="value-amount">R$ 75,00</span>
+                                        <span class="value-percent">5%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tudo que você precisa para gerenciar empréstimos</h2>
+                <p class="section-description">
+                    Recursos poderosos e intuitivos para facilitar seu dia a dia
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon add">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Cadastro Rápido</h3>
+                    <p>Registre novos empréstimos em segundos com todas as informações necessárias</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon list">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="8" y1="6" x2="21" y2="6"></line>
+                            <line x1="8" y1="12" x2="21" y2="12"></line>
+                            <line x1="8" y1="18" x2="21" y2="18"></line>
+                            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3>Lista Organizada</h3>
+                    <p>Visualize todos os empréstimos ativos com filtros por nome e data de vencimento</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon report">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18 7l-5 5-4-4-3 3"></path>
+                        </svg>
+                    </div>
+                    <h3>Relatórios Detalhados</h3>
+                    <p>Gere relatórios completos com gráficos e estatísticas dos seus empréstimos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon wallet">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                            <line x1="1" y1="10" x2="23" y2="10"></line>
+                        </svg>
+                    </div>
+                    <h3>Cálculo Automático</h3>
+                    <p>Juros calculados automaticamente conforme o percentual definido</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon history">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Histórico Completo</h3>
+                    <p>Acompanhe todo o histórico de empréstimos, pagamentos e renovações</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon add">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </div>
+                    <h3>Notificações de Vencimento</h3>
+                    <p>Receba alertas de empréstimos próximos ao vencimento ou atrasados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Veja o sistema em ação</h2>
+                <p class="section-description">
+                    Interface intuitiva e moderna para facilitar seu trabalho
+                </p>
+            </div>
+            <div class="demo-content">
+                <div class="demo-tabs">
+                    <button class="demo-tab active" data-tab="dashboard">Dashboard</button>
+                    <button class="demo-tab" data-tab="loans">Empréstimos</button>
+                    <button class="demo-tab" data-tab="reports">Relatórios</button>
+                </div>
+                <div class="demo-preview">
+                    <div class="demo-screen active" data-screen="dashboard">
+                        <div class="screen-header">
+                            <div class="screen-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>Dashboard - EmprestApp</span>
+                        </div>
+                        <div class="screen-content dashboard-screen">
+                            <div class="welcome-card-demo">
+                                <div class="avatar-demo">👤</div>
+                                <div>
+                                    <h3>Olá, Usuário!</h3>
+                                    <p>Gerencie seus empréstimos</p>
+                                </div>
+                            </div>
+                            <div class="actions-grid-demo">
+                                <div class="action-card-demo">
+                                    <div class="action-icon-demo add">➕</div>
+                                    <h4>Novo Empréstimo</h4>
+                                </div>
+                                <div class="action-card-demo">
+                                    <div class="action-icon-demo list">📋</div>
+                                    <h4>Empréstimos</h4>
+                                </div>
+                                <div class="action-card-demo">
+                                    <div class="action-icon-demo report">📊</div>
+                                    <h4>Relatório</h4>
+                                </div>
+                                <div class="action-card-demo">
+                                    <div class="action-icon-demo history">⏰</div>
+                                    <h4>Histórico</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-screen" data-screen="loans">
+                        <div class="screen-header">
+                            <div class="screen-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>Empréstimos - EmprestApp</span>
+                        </div>
+                        <div class="screen-content loans-screen">
+                            <div class="filters-demo">
+                                <div class="filter-item-demo">
+                                    <span>🔍</span>
+                                    <input type="text" placeholder="Filtrar por nome" disabled>
+                                </div>
+                                <div class="filter-item-demo">
+                                    <span>📅</span>
+                                    <input type="date" disabled>
+                                </div>
+                            </div>
+                            <div class="loans-list-demo">
+                                <div class="loan-card-demo">
+                                    <div class="status-badge success">✓ Em dia</div>
+                                    <div class="loan-info-demo">
+                                        <div class="loan-avatar-demo">👤</div>
+                                        <div>
+                                            <h4>João Silva</h4>
+                                            <p>Vence: 15/12/2024</p>
+                                        </div>
+                                        <div class="loan-value-demo">
+                                            <span>R$ 1.000,00</span>
+                                            <small>5% juros</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="loan-card-demo">
+                                    <div class="status-badge success">✓ Em dia</div>
+                                    <div class="loan-info-demo">
+                                        <div class="loan-avatar-demo">👤</div>
+                                        <div>
+                                            <h4>Maria Santos</h4>
+                                            <p>Vence: 20/12/2024</p>
+                                        </div>
+                                        <div class="loan-value-demo">
+                                            <span>R$ 1.500,00</span>
+                                            <small>5% juros</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-screen" data-screen="reports">
+                        <div class="screen-header">
+                            <div class="screen-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>Relatórios - EmprestApp</span>
+                        </div>
+                        <div class="screen-content reports-screen">
+                            <div class="stats-grid-demo">
+                                <div class="stat-card-demo">
+                                    <h3>R$ 5.000</h3>
+                                    <p>Total Recebido</p>
+                                </div>
+                                <div class="stat-card-demo">
+                                    <h3>12</h3>
+                                    <p>Empréstimos Ativos</p>
+                                </div>
+                                <div class="stat-card-demo">
+                                    <h3>2</h3>
+                                    <p>Atrasados</p>
+                                </div>
+                            </div>
+                            <div class="chart-demo">
+                                <div class="chart-bars">
+                                    <div class="bar" style="height: 60%"></div>
+                                    <div class="bar" style="height: 80%"></div>
+                                    <div class="bar" style="height: 45%"></div>
+                                    <div class="bar" style="height: 90%"></div>
+                                    <div class="bar" style="height: 70%"></div>
+                                    <div class="bar" style="height: 85%"></div>
+                                </div>
+                                <p class="chart-label">Receita Mensal (últimos 6 meses)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Planos que cabem no seu bolso</h2>
+                <p class="section-description">
+                    Escolha o plano ideal para suas necessidades
+                </p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Básico</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">R$ 99,90</span>
+                            <span class="price-period">/mês</span>
+                        </div>
+                        <p class="pricing-description">Perfeito para começar</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Até 15 empréstimos ativos</li>
+                        <li>✓ Cálculo automático de juros</li>
+                        <li>✓ Relatórios básicos</li>
+                        <li>✓ Suporte por email</li>
+                        <!-- <li>✓ Acesso mobile</li> -->
+                    </ul>
+                    <a href="#signup" class="btn-outline btn-block">Começar Agora</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Mais Popular</div>
+                    <div class="pricing-header">
+                        <h3>Profissional</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">R$ 149,90</span>
+                            <span class="price-period">/mês</span>
+                        </div>
+                        <p class="pricing-description">Para profissionais</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Empréstimos ilimitados</li>
+                        <li>✓ Cálculo automático de juros</li>
+                        <li>✓ Relatórios avançados</li>
+                        <li>✓ Exportação de dados</li>
+                        <li>✓ Suporte prioritário</li>
+                        <li>✓ Acesso mobile e desktop</li>
+                        <li>✓ Backup automático</li>
+                    </ul>
+                    <a href="#signup" class="btn-primary btn-block">Começar Agora</a>
+                </div>
+                <!-- <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Empresarial</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">R$ 199</span>
+                            <span class="price-period">/mês</span>
+                        </div>
+                        <p class="pricing-description">Para empresas</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Tudo do Profissional</li>
+                        <li>✓ Múltiplos usuários</li>
+                        <li>✓ API personalizada</li>
+                        <li>✓ Integrações customizadas</li>
+                        <li>✓ Suporte dedicado 24/7</li>
+                        <li>✓ Treinamento da equipe</li>
+                        <li>✓ SLA garantido</li>
+                    </ul>
+                    <a href="#signup" class="btn-outline btn-block">Falar com Vendas</a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que nossos clientes dizem</h2>
+                <p class="section-description">
+                    Histórias reais de quem já usa o EmprestApp
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "O EmprestApp transformou completamente minha gestão de empréstimos. 
+                        Antes eu perdia muito tempo com planilhas, agora tudo é automático e organizado."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💼</div>
+                        <div>
+                            <h4>Carlos Mendes</h4>
+                            <p>Pequeno Empresário</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "A interface é muito intuitiva e os relatórios me ajudam a tomar decisões 
+                        melhores. Recomendo para qualquer pessoa que trabalhe com empréstimos."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍💼</div>
+                        <div>
+                            <h4>Ana Paula</h4>
+                            <p>Consultora Financeira</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "O sistema de notificações de vencimento é perfeito! Nunca mais perdi 
+                        um pagamento. Vale cada centavo investido."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💻</div>
+                        <div>
+                            <h4>Roberto Silva</h4>
+                            <p>Autônomo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-description">
+                    Tire suas dúvidas sobre o EmprestApp
+                </p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Como funciona o período de teste?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oferecemos 14 dias de teste gratuito, sem necessidade de cartão de crédito. 
+                        Você terá acesso completo a todas as funcionalidades durante o período de teste.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Meus dados estão seguros?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Utilizamos criptografia de ponta a ponta e fazemos backups automáticos 
+                        diários. Seus dados estão protegidos e você pode exportá-los a qualquer momento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Posso cancelar a qualquer momento?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim, você pode cancelar sua assinatura a qualquer momento, sem multas ou taxas. 
+                        Seus dados permanecerão acessíveis até o final do período pago.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>O sistema funciona no celular?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! O EmprestApp é totalmente responsivo e funciona perfeitamente em 
+                        smartphones, tablets e computadores. Acesse de qualquer lugar, a qualquer hora.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Preciso instalar algo?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não! O EmprestApp é 100% online. Basta criar sua conta e começar a usar 
+                        imediatamente através do navegador. Não é necessário instalar nada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para transformar sua gestão de empréstimos?</h2>
+                <p>Comece hoje mesmo e veja a diferença que o EmprestApp faz no seu negócio</p>
+                <div class="cta-buttons">
+                    <a href="#signup" class="btn-primary btn-large">Começar Grátis</a>
+                    <a href="#demo" class="btn-secondary btn-large">Ver Demonstração</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">💰</div>
+                        <span class="logo-text">EmprestApp</span>
+                    </div>
+                    <p>Gerencie seus empréstimos de forma profissional e eficiente.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Produto</h4>
+                    <ul>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#pricing">Preços</a></li>
+                        <li><a href="#demo">Demonstração</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Carreiras</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacidade</a></li>
+                        <li><a href="#terms">Termos</a></li>
+                        <li><a href="#security">Segurança</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EmprestApp. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
